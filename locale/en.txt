@@ -1,0 +1,55 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_67A74AA4_6AF5_96E7_41CA_BECD5BAC6EEC.label = Corridor
+panorama_67ACE7BF_6AF4_9EE2_41B4_7DFCAC79EF7B.label = Dining_View 1
+panorama_67AB48FB_6AF4_F261_41D3_CE2ADA0E0BB5.label = Dining_View 2
+panorama_67A3889E_6AF4_92A3_41AE_2F4989A24247.label = Dining_View 3
+panorama_67A2A434_6AF4_B1E7_41D3_EAD9DCF07F55.label = Ensuite_View 1
+panorama_67A62680_6AF4_9E9E_41BD_7DB33DE77DBD.label = Ensuite_View 2
+panorama_67B95759_6AF4_FFA1_41A8_B92C4E138E8D.label = Ensuite_View 3
+panorama_645E6750_6AF7_9FBE_41B7_2E61988451A8.label = Entry
+panorama_67A30792_6AF4_9EA3_41DA_4E806B54E1F8.label = Exterior_View 1
+panorama_67A52546_6AFC_93A2_41CE_F283D7CF1609.label = Exterior_View 10
+panorama_67BFF997_6AFC_B2A1_41D3_BA14F867B2BC.label = Exterior_View 11
+panorama_67BBF00C_6AFC_F1A6_41D2_A315A89E5D96.label = Exterior_View 12
+panorama_67A657DF_6AFC_9EA1_41D2_10B3725108EC.label = Exterior_View 13
+panorama_67A5AF2D_6AFC_8FE6_41A4_3787983B86E7.label = Exterior_View 14
+panorama_67A39C14_6AFC_71A7_41AD_2F99F511E88A.label = Exterior_View 15
+panorama_67B27EA7_6AFD_8EE1_41DA_AA6BF6E862D1.label = Exterior_View 16
+panorama_67BB2774_6AFD_9E66_41BA_668321B89E05.label = Exterior_View 17
+panorama_67941553_6AFD_93A1_41D9_F42E86403F48.label = Exterior_View 17a
+panorama_67571167_6AFC_7261_41D4_0F5097716596.label = Exterior_View 17b
+panorama_67ACF9F1_6AFC_927E_41C8_C971A2142612.label = Exterior_View 18
+panorama_67856806_6AFC_91A3_41C6_3ACFB8770520.label = Exterior_View 19
+panorama_67BC58AF_6AF4_B2E1_41D0_4F96513EE5E4.label = Exterior_View 2
+panorama_67A95EBF_6AFC_8EE1_41D0_6283430FDF0B.label = Exterior_View 20
+panorama_67A0FD1E_6AF4_93A3_41CF_B6BFD120D302.label = Exterior_View 3
+panorama_679BE9C4_6AFB_92A6_41C7_303ED6858CCE.label = Exterior_View 4
+panorama_67B99A71_6AFB_B67E_41D3_8AF37179B882.label = Exterior_View 5
+panorama_67B9EDA5_6AFB_92E1_41C3_3B28870B503F.label = Exterior_View 6
+panorama_67BE00F9_6AFB_9261_41CA_22AA7166D9C8.label = Exterior_View 7
+panorama_67BD1642_6AFB_B1A3_41B7_AE9BA80A395C.label = Exterior_View 8
+panorama_679D2040_6AFC_719E_41D6_D8DABCEC89D2.label = Exterior_View 9
+panorama_678EC1B9_6AF7_92EE_41D3_2A1268AA59AE.label = Kitchen_View 1
+panorama_7E8FE3C3_73E5_C6B0_4191_547092365787.label = Kitchen_View 2
+panorama_7E3D6EF4_73E4_5E50_41D6_C47C7A2E65BA.label = Kitchen_View 3
+panorama_7E05E111_73E4_43D0_4170_68DF3144148A.label = Kitchen_View 4
+panorama_7E599788_73E4_CEBF_41CA_C9A120317354.label = Kitchen_View 5
+panorama_67AA2E18_6AF4_B1AF_41D0_37545B8AAD11.label = Living_View 1
+panorama_67A4E3C8_6AF4_76AF_4191_BC26ADD82740.label = Living_View 2
+panorama_67A3757E_6AF5_9263_41C3_5DD407915426.label = Living_View 3
+panorama_67A1D86D_6AF5_B261_41B7_518865221BC7.label = Living_View 4
+panorama_678155E2_6AF5_9262_41CD_E6B56AD3371E.label = Master bedroom_View 1
+panorama_67AB4D94_6AF5_B2A6_41D3_CDBEC9CFB044.label = Master bedroom_View 2
+panorama_67BC5F46_6AF5_8FA2_41C9_3764240F874A.label = Master bedroom_View 3
+panorama_67BFB1D8_6AF4_92AE_41B2_B57003359D3E.label = Master bedroom_View 4
+
+## Tour
+
+### Description
+
+### Title
+tour.name = 20250709113314
